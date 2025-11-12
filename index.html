@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Tableau de Bord</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Tableau de Bord Principal</h1>
+        <button id="toggle-sidebar">☰</button>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li><a href="#apercu">Aperçu</a></li>
+                    <li><a href="#statistiques">Statistiques</a></li>
+                    <li><a href="#rapports">Rapports</a></li>
+                    <li><a href="#parametres">Paramètres</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <section id="apercu" class="card">
+                <h2>📊 Aperçu</h2>
+                <p>Bienvenue sur votre tableau de bord. Ici, vous trouverez un résumé de vos données principales.</p>
+                <div id="data-display">Chargement des données...</div>
+            </section>
+
+            <section id="statistiques" class="card">
+                <h2>📈 Statistiques Clés</h2>
+                <div class="stat-grid">
+                    <div class="stat-item">
+                        <h3>Ventes</h3>
+                        <p class="value" id="sales-value">0</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>Utilisateurs</h3>
+                        <p class="value" id="users-value">0</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>Taux de Conversion</h3>
+                        <p class="value" id="conversion-value">0%</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
